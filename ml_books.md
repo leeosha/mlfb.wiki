@@ -1,7 +1,7 @@
 # 1.English book
 ###《pattern recognition & machine learning》（简称PRML，by Christopher M. Bishop）
  
-Bayesian流派（当前的主流流派哟）的机器学习经典书籍，纸质书籍炒鸡贵989￥，网上有PDF，作为屁民还是走中国特色的道路吧。
+Bayesian流派（当前的主流流派哟）的机器学习经典书籍，纸质书籍炒鸡贵898￥，网上有PDF，作为屁民还是走中国特色的道路吧。
 
 ###《The elements of statistical learning》
 
