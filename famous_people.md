@@ -14,7 +14,7 @@ Andrew Ng  香港出身，中文名"吴恩达"，稍微弱一点，但是相信�
 
 # Michael Jordon
 Yoshua Bengio是Michael Jordon的博士后， Andrew Ng也是师从Michael Jodon并且是其的"得意门生"。
-机器学习届的"泰山北斗"，一手开创统计ML, 涵盖的领域包括： Bayesian nonparametric analysis, probabilistic graphical models, spectral methods, kernel machines and signal processing, statistical genetics, computational biology, information retrieval and natural language processing(摘自其主页介绍http://www.eecs.berkeley.edu/Faculty/Homepages/jordan.html)，正好9个领域，简直真真是"独孤九剑"了，让人叹为观止。
+机器学习届的"泰山北斗"，一手开创统计ML, 涵盖的领域包括： Bayesian nonparametric analysis, probabilistic graphical models, spectral methods, kernel machines and signal processing, statistical genetics, computational biology, information retrieval and natural language processing(摘自其主页介绍http://www.eecs.berkeley.edu/Faculty/Homepages/jordan.html) ，正好9个领域，简直真真是"独孤九剑"了，让人叹为观止。
 
 #Jeff Dean
 人称互联网战神，Google Senior Fellow(Google工程师最高级别，这个级别就是为Jeff Dean设立的)，缔造了谷歌的很多系统和框架，极大的影响了当今互联网、大数据的技术深度和演进。其贡献包括：MapReduce BigTable的发明人(谷歌老三架马车是GFS Mapreduce Bigtable)那2篇牛paper作者，Google Adsense & Adwords第一个版本作者，Five generation谷歌网页检索系统作者、Protocal buffer作者，分布式操作系统创始人，Google News作者，Spanner作者，DistBelief作者(这个和深度学习相关), Google Translate创始人。
