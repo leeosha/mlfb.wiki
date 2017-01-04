@@ -12,11 +12,11 @@ Welcome to the MLFB(Machine Learning For Beginners) wiki!
 
 机器学习基础之正则项
 
-协同过滤及其变种
+协同过滤 以及 工业界推荐系统的Match：Item-based Collaborative Filter  
 
 线性回归
 
-逻辑回归
+逻辑回归 以及 工业界推荐系统的Rank：点击率预测模型
 
 随机森林
 
@@ -27,6 +27,8 @@ bagging思想
 AdaBoosting 
 
 GBDT （XGBoost）
+
+GBDT + LR 实现点击率预测：
 
 前馈神经网络
 
