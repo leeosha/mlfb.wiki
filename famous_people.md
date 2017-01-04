@@ -1,3 +1,7 @@
+
+ <font color=red>大家可以去搜相关人的个人主页和微博进行关注，以获取业界最新进展</font>
+
+
 # 现在最热的deep learning方面的大神们
 
 Geoff Hinton  深度学习的"开山祖师爷"，这老爷子坚持探索神经网络几十年，终于没有白费，加入Google搞Google Brain去了
