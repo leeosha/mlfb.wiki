@@ -2,6 +2,8 @@ Welcome to the MLFB(Machine Learning For Beginners) wiki!
 
 [什么是机器学习 ？算法、数据挖掘、机器学习之间的关系？模型长什么样？](what_is_machine_learning)
 
+[机器学习方面的国际大神、国内知名的大拿](famous_people)
+
 机器学习基础之导数
 
 机器学习基础之蒙特卡罗(Monte Carlo method)
