@@ -4,6 +4,8 @@ Welcome to the MLFB(Machine Learning For Beginners) wiki!
 
 机器学习基础之导数
 
+机器学习基础之蒙特卡罗
+
 机器学习基础之泰勒展开公式
 
 机器学习基础之矩阵运算
