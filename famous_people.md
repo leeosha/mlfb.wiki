@@ -1,8 +1,11 @@
 # 现在最热的deep learning方面的大神们
 
 Geoff Hinton  深度学习的"开山祖师爷"，这老爷子坚持探索神经网络几十年，终于没有白费，加入Google搞Google Brain去了
+
 Yann Lecun   一手创立卷积神经网络CNN，这也是目前DL在图像上边发力的必备武器。加入Facebook任人工智能研究室主任，Yann Lecun是Hinton的博士后学生
+
 Yoshua Bengio   蒙特利尔大学潜心学术界。Yann Lecun和Yoshua Bengio是AT&T的同事
+
 Andrew Ng  香港出身，中文名"吴恩达"，稍微弱一点，但是相信基本每个人都看过他的教学视频，去了百度搞Baidu Brain
 
 # Michael Jordon
@@ -14,13 +17,22 @@ Yoshua Bengio是Michael Jordon的博士后， Andrew Ng也是师从Michael Jodon
 
 #中国的大拿们（当然大部分在国外混）
 李航
+
 周志华
+
 张志华
+
 张栋
+
 戴文渊
+
 李沐
+
 陈天奇 xgboost
+
 王乃岩 百度少帅
+
 张潼
+
 余凯
 
