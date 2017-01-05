@@ -4,7 +4,7 @@ Welcome to the MLFB(Machine Learning For Beginners) wiki!
 
 [机器学习方面的国际大神、国内知名的大拿](famous_people)
 
-[机器学习书籍](ml_books)
+[机器学习书籍墙裂推荐](ml_books)
 
 机器学习基础之导数
 
