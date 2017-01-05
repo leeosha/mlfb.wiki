@@ -14,9 +14,13 @@ Welcome to the MLFB(Machine Learning For Beginners) wiki!
 
 机器学习基础之矩阵运算
 
-[机器学习基础之目标函数](objective_function)
+机器学习基础之三要素：1.模型 2.学习目标 3.优化算法
 
-机器学习基础之正则项
+机器学习基础之三要素：1.模型
+
+[机器学习基础之三要素：2.目标函数 & 正则项](objective_function)
+
+机器学习基础之三要素：3.优化算法
 
 协同过滤 以及 工业界推荐系统的Match：Item-based Collaborative Filter  
 
