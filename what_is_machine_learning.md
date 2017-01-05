@@ -77,7 +77,8 @@ feaN| ...
 
     //fun_type如果是1表示使用的是logistic loss
 
-    //featureid是否是离散特征，1表示是离散特征，0表示连续特征，如果有三个特征，第二个特征是离散特征，其他是连续特征，则为 0 1 0
+    //featureid是否是离散特征，1表示是离散特征，0表示连续特征，
+如果有三个特征，第二个特征是离散特征，其他是连续特征，则为 0 1 0
 
 [tree_id]    [node_count]
 
@@ -93,7 +94,8 @@ feaN| ...
 
     //pred 结点的预测值 
 
-    //next_node_id :指向左子树的node_id, 右子树的node_id为next_node_id + 1, 若next_node_id <=0 ,表示为叶子结点
+    //next_node_id :指向左子树的node_id, 右子树的node_id为next_node_id + 1, 
+若next_node_id <=0 ,表示为叶子结点
 
 示例
 
