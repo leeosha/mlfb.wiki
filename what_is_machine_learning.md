@@ -75,13 +75,13 @@ feaN| ...
 
 [tree_count] [fun_type] [feature是否是离散特征列表]
 
-   //fun_type如果是1表示使用的是logistic loss
+    //fun_type如果是1表示使用的是logistic loss
 
-   //featureid是否是离散特征，1表示是离散特征，0表示连续特征，如果有三个特征，第二个特征是离散特征，其他是连续特征，则为 0 1 0
+    //featureid是否是离散特征，1表示是离散特征，0表示连续特征，如果有三个特征，第二个特征是离散特征，其他是连续特征，则为 0 1 0
 
 [tree_id]    [node_count]
 
-   //接下来的node_count，每一行表示一个结点,
+    //接下来的node_count，每一行表示一个结点,
 
 [node_id]  [fid] [split_value]  [pred] [next_node_id] {额外的模型信息，对于预测来说可忽略}
 
