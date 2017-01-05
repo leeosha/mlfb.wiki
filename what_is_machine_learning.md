@@ -73,5 +73,36 @@ feaN| ...
 
 ##（2）决策树模型
 
+[tree_count] [fun_type] [feature是否是离散特征列表]
+//fun_type如果是1表示使用的是logistic loss
+//featureid是否是离散特征，1表示是离散特征，0表示连续特征，如果有三个特征，第二个特征是离散特征，其他是连续特征，则为 0 1 0
+[tree_id]    [node_count]
+//接下来的node_count，每一行表示一个结点,
+[node_id]  [fid] [split_value]  [pred] [next_node_id] {额外的模型信息，对于预测来说可忽略}
+    //node_id node 序号
+    //fid 分裂的feature id
+    //split_value 分裂值 
+    //pred 结点的预测值 
+    //next_node_id :指向左子树的node_id, 右子树的node_id为next_node_id + 1, 若next_node_id <=0 ,表示为叶子结点
+
+示例
+100
+0 5
+0 0 0.5 0.002 1
+1 1 0.5 0.001 3
+2 -1 0 0.0005 0
+3 -1 0 -0.002 0 
+4 -1 0 0.1  0
+1 6
+0 0 0.5 0.002 1
+1 1 2.5 0.001 3
+2 2 1.5 0.0005 5
+3 -1 0 -0.002 0 
+4 -1 0 0.1  0
+5 -1 0 -0.002 0 
+6 -1 0 0.1  0
+2 19
+.....
+
 ##（3）神经网络
 
