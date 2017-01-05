@@ -14,7 +14,7 @@ Welcome to the MLFB(Machine Learning For Beginners) wiki!
 
 机器学习基础之矩阵运算
 
-机器学习基础之目标函数
+[机器学习基础之目标函数](objective_function)
 
 机器学习基础之正则项
 
